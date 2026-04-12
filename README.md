@@ -83,7 +83,7 @@ Casual riders average 19:14/ride — membership pays off per minute faster for t
 
 | File | Description |
 |---|---|
-| [`cyclistic_case_study.docx`](cyclistic_case_study.docx) | Full written analysis (Ask → Prepare → Process → Analyze → Share → Act) |
+| [`cyclistic_case_study.docx`](cyclistic_case_study.pdf) | Full written analysis (Ask → Prepare → Process → Analyze → Share → Act) |
 | [`cyclistic_analysis.pptx`](cyclistic_analysis.pptx) | 13-slide executive presentation |
 | `chart1–6 .png` | Individual chart exports |
 
